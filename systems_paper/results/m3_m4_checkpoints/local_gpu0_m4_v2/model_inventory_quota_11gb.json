@@ -1,0 +1,16 @@
+{
+  "k0_court_calib_net": "HighResolutionNet-FP16",
+  "upload_perception_net": "ResNet50-1080p-Perception-FP16",
+  "T2_1P5B_LLM": {
+    "checkpoint": "Qwen/Qwen2.5-1.5B-Instruct@989aa798",
+    "dtype": "float16",
+    "vram_mib": 2945.7
+  },
+  "neural_tts": {
+    "model_id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "dtype": "bfloat16",
+    "tts_vram_mib": 2061.8,
+    "tts_load_ms": 10002.05,
+    "backend": "qwen3_tts_live"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "experiment_name": "m4_contention_energy",
+  "shard_index": 0,
+  "num_shards": 1,
+  "status": "completed",
+  "completed_count": 166,
+  "total_target": 83,
+  "corrupt_lines_recovered": 0,
+  "updated_at_utc": "2026-12-30T10:21:13.539389+00:00",
+  "preempted_reason": null,
+  "profile_id": "local_gpu1_2080ti_22gb",
+  "dry_run": false
+}

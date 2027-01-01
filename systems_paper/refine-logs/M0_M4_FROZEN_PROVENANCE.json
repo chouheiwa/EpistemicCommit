@@ -1,0 +1,156 @@
+{
+  "schema_version": "epistemic_commit.m5_provenance.v1",
+  "branch": "main",
+  "baseline_commit": "c6a2031",
+  "pinned_cryptographic_ids": {
+    "calib_provider_sha256": "55dfbfae136c402e893ec27b83aac9ec77d22ebd6d981bc2db8021dcbdde61ed",
+    "m1_calib_provider_sha256": "55dfbfae136c402e893ec27b83aac9ec77d22ebd6d981bc2db8021dcbdde61ed",
+    "m2_calib_provider_sha256": "55dfbfae136c402e893ec27b83aac9ec77d22ebd6d981bc2db8021dcbdde61ed",
+    "verifier_policy_sha256": "1469a639f05aad835f7971b07cf81625d5c3eaaa7f9f6094725b5cf9995ccb95",
+    "frozen_certicourt_git_head": "048648ab0e7e9aa2deb2e7e09ab4d89f33c1a540"
+  },
+  "hardware_metadata": {
+    "m0_m2_pure_cpu": {
+      "cuda_visible_devices": "",
+      "cpu_host": "AMD EPYC 7K62 (96 logical cores, 125 GiB RAM)",
+      "gpu_hours": 0.0
+    },
+    "m3_live_multimodal": {
+      "profile_id": "kaggle_t4x2_30gb",
+      "gpus": "2 x NVIDIA Tesla T4 (2 x 15,360 MiB = 30,720 MiB VRAM, Turing SM 7.5, FP16)",
+      "vlm": "Qwen3.5-35B-A3B-UD-IQ4_XS + mmproj-F16.gguf + CPU mmap Engram (llama-server b13838/b13842)",
+      "tts": "Qwen3-TTS-12Hz-1.7B-VoiceDesign (float16, 12 Hz first-packet streaming)",
+      "grammar_engine": "xgrammar 0.2.2 + llama-server LL(1) Phi(S_EED) GBNF",
+      "n_total_merged_records": 14400,
+      "temperatures": [
+        0.0,
+        0.35
+      ]
+    },
+    "m4_live_contention_energy": {
+      "profile_id": "local_gpu1_2080ti_22gb",
+      "cuda_visible_devices": "1",
+      "nvml_physical_gpu_indices": [
+        1
+      ],
+      "gpu": "1 x NVIDIA GeForce RTX 2080 Ti (22,528 MiB physical VRAM, Turing SM 7.5)",
+      "vram_submodes": [
+        "native_22gb",
+        "quota_11gb"
+      ],
+      "quota_11gb_mechanism": "torch.cuda.set_per_process_memory_fraction(0.50) -> 11,264 MiB cap",
+      "vlm": "Qwen2.5-VL-7B-Instruct (float16)",
+      "tts": "Qwen3-TTS-12Hz-1.7B-VoiceDesign (float16)",
+      "n_total_records": 166,
+      "elapsed_sec": 2297.458
+    }
+  },
+  "frozen_files": {
+    "systems_paper/results/m0_m2/m1_baselines_900ep.json": {
+      "sha256": "7d5f6a7525030f08535693a1b3c316636c536332e4aaad1bed3e10df4b929c02",
+      "size_bytes": 123106,
+      "lines": 4066
+    },
+    "systems_paper/results/m0_m2/m2_async_calib_180shots.json": {
+      "sha256": "e83da34901e74a50074fc444994c46083a561fc83de9b444e62a14c0a5e10c59",
+      "size_bytes": 76949,
+      "lines": 2534
+    },
+    "systems_paper/results/m0_m2/m2_chaos_9classes.json": {
+      "sha256": "e66c2a4e0a87c312d7f07cb0f3e2d585bd23c16f479262afa1a823cd03ce4046",
+      "size_bytes": 11949,
+      "lines": 444
+    },
+    "systems_paper/results/m3_live/m3_multimodal_live_summary.json": {
+      "sha256": "65de97d450fdecdbcd0f61b89106c4a2bd6393099f8498f588e9ddcf1a1dcf5e",
+      "size_bytes": 427489,
+      "lines": 13877
+    },
+    "systems_paper/results/m3_live/m3_frr_audit_150_manifest.jsonl": {
+      "sha256": "08d2d339d726bf6b38259e17a0b8024f7f9d076bb823c8e0a28e288eb85b12f2",
+      "size_bytes": 203952,
+      "lines": 150
+    },
+    "systems_paper/results/m3_live/m3_frr_audit_150_blind_sheet.csv": {
+      "sha256": "29817838c277538a5e8fe9b6a86dda1feebf6a1a1193b2e8847c9f7b9f441600",
+      "size_bytes": 132806,
+      "lines": 513
+    },
+    "systems_paper/results/m4_live/m4_contention_energy_summary.json": {
+      "sha256": "8d08d9e9957e886b3058a884846bf05e9b08257a07b51cbb2b3ff09c0ed832ae",
+      "size_bytes": 64428,
+      "lines": 2206
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/kaggle_preflight_s0.json": {
+      "sha256": "af4c885e225a44296639d14aabd9ca8882953676e9a6031cbab678843b73876f",
+      "size_bytes": 5366,
+      "lines": 216
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/kaggle_preflight_s1.json": {
+      "sha256": "fd8e2e991d6411d69c9314f898ddbd21f468abe88024f4486ad13a4b8cbe2329",
+      "size_bytes": 5365,
+      "lines": 216
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/kaggle_preflight_s2.json": {
+      "sha256": "3fabd36ef3a02faff8ee6f42048b31eb6ff6a2fb3c7079379ada77a08d8b8253",
+      "size_bytes": 5367,
+      "lines": 216
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/kaggle_preflight_s3.json": {
+      "sha256": "419f92659c092092920720bf57cc81f5d4101ecc7f798ee7fe08149d3b21e581",
+      "size_bytes": 5365,
+      "lines": 216
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_000_of_004.jsonl": {
+      "sha256": "4b6f2e306b0e8e2db0317aff160da9c7ac741c070d8e30f532c4ad81e441f2ec",
+      "size_bytes": 5869803,
+      "lines": 3600
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_000_of_004.state.json": {
+      "sha256": "2046c20ff7669117fe35f9288ba9f6d08f199f24eaa0bd8c9818b59531370384",
+      "size_bytes": 321,
+      "lines": 13
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_001_of_004.jsonl": {
+      "sha256": "98c9761bdc1a23e42eabf2ec0aba6d89e988a437e0efde51794c8b716d1d56ad",
+      "size_bytes": 6378294,
+      "lines": 3600
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_001_of_004.state.json": {
+      "sha256": "05849af9ffa552ebbc3e0aadef025d76b0d14b2d8c3aebfcd662fb48036322f0",
+      "size_bytes": 321,
+      "lines": 13
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_002_of_004.jsonl": {
+      "sha256": "e6e45ede6534de6092b5daa5691c947b677d78b79eca091f8358d27c120abf03",
+      "size_bytes": 6109455,
+      "lines": 3600
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_002_of_004.state.json": {
+      "sha256": "14db8c77e68dfd3ee69a966aac922a636f98a94e9832df421ab4931687107f4a",
+      "size_bytes": 321,
+      "lines": 13
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_003_of_004.jsonl": {
+      "sha256": "09da2e61693e1d3906e50e93d0d3d02ed82d9736f16fb3ca94c8145cb14391af",
+      "size_bytes": 6564546,
+      "lines": 3600
+    },
+    "systems_paper/results/m3_m4_checkpoints/kaggle_t4x2/m3_live.shard_003_of_004.state.json": {
+      "sha256": "a69a264517f71fad764be8dd970525577648bf72b61e74aa40846d00c6cf4df8",
+      "size_bytes": 321,
+      "lines": 13
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu1/m4_contention_energy.shard_000_of_001.jsonl": {
+      "sha256": "d4d52355b80492c3e44c67f38c4c6c13041cb666e5d9c8be76d679b4c43168ed",
+      "size_bytes": 144298,
+      "lines": 166
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu1/m4_contention_energy.shard_000_of_001.state.json": {
+      "sha256": "8b38acf707fca2cd1d15022a80c68a78fddab40479b5fe44fef5129dea3ac6c9",
+      "size_bytes": 337,
+      "lines": 13
+    }
+  },
+  "public_release_note": "Local workstation path prefixes in worker_python/checkpoint metadata were anonymized for public release; all experimental telemetry and measurements are bit-identical."
+}

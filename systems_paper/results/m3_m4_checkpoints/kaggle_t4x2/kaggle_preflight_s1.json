@@ -1,0 +1,216 @@
+{
+  "stages": [
+    {
+      "stage": "boot",
+      "timestamp_utc": "2026-12-30T18:43:45Z",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "vram_used_mib": 0.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "vram_used_mib": 0.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        }
+      ],
+      "disks": {
+        "/": {
+          "total_gib": 8156.88,
+          "free_gib": 2499.5
+        },
+        "/tmp": {
+          "total_gib": 8156.88,
+          "free_gib": 2499.5
+        },
+        "/kaggle/working": {
+          "total_gib": 19.52,
+          "free_gib": 19.5
+        }
+      },
+      "mem_available_gib": 30.26
+    },
+    {
+      "stage": "after_gguf_download",
+      "timestamp_utc": "2026-12-30T18:48:31Z",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "vram_used_mib": 0.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "vram_used_mib": 0.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        }
+      ],
+      "disks": {
+        "/": {
+          "total_gib": 8156.88,
+          "free_gib": 2467.02
+        },
+        "/tmp": {
+          "total_gib": 8156.88,
+          "free_gib": 2467.02
+        },
+        "/kaggle/working": {
+          "total_gib": 19.52,
+          "free_gib": 19.5
+        }
+      },
+      "mem_available_gib": 29.78
+    },
+    {
+      "stage": "after_llama_server_ready",
+      "timestamp_utc": "2026-12-30T18:54:50Z",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "vram_used_mib": 12615.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 48.0
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "vram_used_mib": 8081.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 43.0
+        }
+      ],
+      "disks": {
+        "/": {
+          "total_gib": 8156.88,
+          "free_gib": 2466.84
+        },
+        "/tmp": {
+          "total_gib": 8156.88,
+          "free_gib": 2466.84
+        },
+        "/kaggle/working": {
+          "total_gib": 19.52,
+          "free_gib": 19.5
+        }
+      },
+      "mem_available_gib": 28.53
+    },
+    {
+      "stage": "after_both_llm_and_tts_ready",
+      "timestamp_utc": "2026-12-30T18:56:08Z",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "vram_used_mib": 12615.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "vram_used_mib": 13175.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        }
+      ],
+      "disks": {
+        "/": {
+          "total_gib": 8156.88,
+          "free_gib": 2462.52
+        },
+        "/tmp": {
+          "total_gib": 8156.88,
+          "free_gib": 2462.52
+        },
+        "/kaggle/working": {
+          "total_gib": 19.52,
+          "free_gib": 19.5
+        }
+      },
+      "mem_available_gib": 27.41
+    },
+    {
+      "stage": "benchmark_completed",
+      "timestamp_utc": "2026-12-30T20:13:15Z",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "Tesla T4",
+          "vram_used_mib": 12617.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        },
+        {
+          "index": 1,
+          "name": "Tesla T4",
+          "vram_used_mib": 13261.0,
+          "vram_total_mib": 15360.0,
+          "gpu_util_pct": 0.0
+        }
+      ],
+      "disks": {
+        "/": {
+          "total_gib": 8156.88,
+          "free_gib": 2462.52
+        },
+        "/tmp": {
+          "total_gib": 8156.88,
+          "free_gib": 2462.52
+        },
+        "/kaggle/working": {
+          "total_gib": 19.52,
+          "free_gib": 19.5
+        }
+      },
+      "mem_available_gib": 21.06
+    }
+  ],
+  "llama_server_build": "precompiled_b13838",
+  "llm_winning_attempt": 2,
+  "llm_live_probe": {
+    "plain": {
+      "ttft_ms": 37433.03,
+      "total_ms": 39640.75,
+      "n_tokens": 56,
+      "tok_per_s": 25.37,
+      "sample_text": "[ATOMIC] 第3拍78.5 km/h为回合峰值，旋转与落点决定终结质量。\n[AGG] 4拍短回合节奏紧凑，第28帧68.4 km/h加速衔接，主动压制得分。"
+    },
+    "gbnf_syntax": {
+      "ttft_ms": 143.28,
+      "total_ms": 1283.3,
+      "n_tokens": 56,
+      "tok_per_s": 49.12,
+      "sample_text": "[ATOMIC] 第3拍78.5 km/h为回合峰值，旋转与落点决定终结质量。\n[AGG] 4拍短回合节奏紧凑，第28帧68.4 km/h加速衔接，主动压制得分。"
+    },
+    "gbnf_phi": {
+      "ttft_ms": 127.9,
+      "total_ms": 1247.19,
+      "n_tokens": 54,
+      "tok_per_s": 48.24,
+      "sample_text": "[ATOMIC] 第3拍78.50 km/h为回合峰值，旋转与弧线决定得分效率。\n[AGG] 四拍短回合节奏紧凑，第28帧68.40 km/h加速衔接进攻。"
+    }
+  },
+  "tts_gateway_health": {
+    "status": "ok",
+    "ready": true,
+    "tts_model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "dtype": "float16",
+    "codec_hz": 12
+  },
+  "tts_live_probe": {
+    "first_packet_ms": 6088.18,
+    "total_synth_ms": 6088.64,
+    "wav_bytes": 7724
+  }
+}

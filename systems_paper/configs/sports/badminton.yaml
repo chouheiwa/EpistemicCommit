@@ -1,0 +1,59 @@
+contract_version: "1.0.0"
+sport: badminton
+display_name: "Badminton (BWF)"
+regime: 1
+certicourt_grammar_id: "badminton"
+court_dims:
+  length_m: 13.40
+  width_m: 6.10
+  singles_width_m: 5.18
+  net_height_m: 1.55
+  tau_metric_cm: 10.0
+calibration_policy:
+  backend: "fld"
+  lambda_hat: 0.75
+  max_reproj_err_px: 8.0
+  min_obs_points: 4
+  ring_buffer_max_frames: 30
+  ring_buffer_resize_hw: [384, 640]
+physical_bounds:
+  speed_kmh_min: 20.0
+  speed_kmh_max: 420.0
+  speed_tolerance_kmh: 2.0
+  frame_tolerance: 5
+epistemic_bans:
+  forbid_monocular_high_confidence: true
+  forbid_gated_speed_leak: true
+  forbid_uncertified_3d_metrics: true
+  banned_overclaim_phrases:
+    - "高置信度"
+    - "高置信"
+    - "绝对可靠"
+    - "100%准确"
+    - "完全精确"
+    - "毫无疑问"
+zones:
+  - id: 1
+    code: "front_net_left"
+    label_cn: "左网前"
+    aliases: ["左前场", "左网前区", "front_net_left", "front left"]
+  - id: 2
+    code: "front_net_right"
+    label_cn: "右网前"
+    aliases: ["右前场", "右网前区", "front_net_right", "front right"]
+  - id: 3
+    code: "mid_court"
+    label_cn: "中场区域"
+    aliases: ["中场", "中场区", "mid_court", "midcourt"]
+  - id: 4
+    code: "rear_singles"
+    label_cn: "单打后场"
+    aliases: ["后场区", "后场底线", "rear_singles", "rear court"]
+  - id: 5
+    code: "doubles_alley_left"
+    label_cn: "左双打边区"
+    aliases: ["左侧边线区", "doubles_alley_left", "left alley"]
+  - id: 6
+    code: "doubles_alley_right"
+    label_cn: "右双打边区"
+    aliases: ["右侧边线区", "doubles_alley_right", "right alley"]

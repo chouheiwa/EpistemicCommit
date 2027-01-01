@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+
+@font-face {
+  font-family: 'FreeSansZLab';
+  src: url('file:///usr/share/fonts/truetype/freefont/FreeSans.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FreeSansZLab';
+  src: url('file:///usr/share/fonts/truetype/freefont/FreeSansBold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'FreeSansZLab';
+  src: url('file:///usr/share/fonts/truetype/freefont/FreeSansOblique.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: 'FreeSansZLab', 'FreeSans', sans-serif;
+  color: #111111;
+}
+
+@page { size: 7.16in 3.2in; margin: 0; }
+.canvas {
+  width: 512pt;
+  padding: 2pt 0;
+}
+svg {
+  display: block;
+  width: 512pt;
+  height: 196pt;
+}
+</style>
+</head>
+<body>
+<div class="canvas">
+<svg viewBox="0 0 512 196" width="512" height="196" xmlns="http://www.w3.org/2000/svg"
+     font-family="FreeSansZLab, FreeSans, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5.0" orient="auto">
+      <path d="M 0 0.5 L 9.5 4 L 0 7.5 Z" fill="#111111"/>
+    </marker>
+    <marker id="arr-p" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="6.2" markerHeight="5.0" orient="auto">
+      <path d="M 0 0.5 L 9.5 4 L 0 7.5 Z" fill="#483e8c"/>
+    </marker>
+    <marker id="arr-pl" viewBox="0 0 10 8" refX="1" refY="4" markerWidth="6.2" markerHeight="5.0" orient="auto">
+      <path d="M 10 0.5 L 0.5 4 L 10 7.5 Z" fill="#483e8c"/>
+    </marker>
+  </defs>
+
+  <!-- Subtle divider between (a) and (b) -->
+  <line x1="238" y1="6" x2="238" y2="190" stroke="#c8ccd0" stroke-width="0.85"/>
+
+  <!-- ================= (a) STREAMING TIMELINES ================= -->
+  <text x="118" y="15" text-anchor="middle" font-size="9.8" fill="#111111">(a) Streaming Commit &amp; TTS Timelines</text>
+
+  <!-- Vertical alignment guide ticks drawn BEHIND timeline bars so they never cut through text -->
+  <line x1="102" y1="162" x2="102" y2="177" stroke="#483e8c" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <line x1="158" y1="90" x2="158" y2="177" stroke="#483e8c" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+  <!-- Row 1: B0 -->
+  <text x="4" y="45" text-anchor="start" font-size="9.0" fill="#111111">B0</text>
+  <rect x="30" y="29" width="54" height="25" rx="3" fill="#e8ecf1" stroke="#111111" stroke-width="0.85"/>
+  <text x="57" y="44.7" text-anchor="middle" font-size="8.7" fill="#111111">Decode C1</text>
+  <rect x="84" y="29" width="84" height="25" rx="3" fill="#dc8969" stroke="#111111" stroke-width="0.85"/>
+  <text x="126" y="44.7" text-anchor="middle" font-size="8.7" fill="#ffffff">TTS C1 (Leak)</text>
+  <rect x="168" y="29" width="60" height="25" rx="3" fill="#e8ecf1" stroke="#111111" stroke-width="0.85"/>
+  <text x="198" y="44.7" text-anchor="middle" font-size="8.7" fill="#111111">TTS C2</text>
+
+  <!-- Row 2: B3 -->
+  <text x="4" y="81" text-anchor="start" font-size="9.0" fill="#111111">B3</text>
+  <rect x="30" y="65" width="106" height="25" rx="3" fill="#e8ecf1" stroke="#111111" stroke-width="0.85"/>
+  <text x="83" y="80.7" text-anchor="middle" font-size="8.7" fill="#111111">Buffer Full Turn</text>
+  <rect x="136" y="65" width="22" height="25" rx="3" fill="#483e8c" stroke="#111111" stroke-width="0.85"/>
+  <text x="147" y="80.7" text-anchor="middle" font-size="8.7" fill="#ffffff">V</text>
+  <rect x="158" y="65" width="70" height="25" rx="3" fill="#1b76d2" stroke="#111111" stroke-width="0.85"/>
+  <text x="193" y="80.7" text-anchor="middle" font-size="8.7" fill="#ffffff">Delayed TTS</text>
+
+  <!-- Row 3: B4 -->
+  <text x="4" y="117" text-anchor="start" font-size="9.0" fill="#111111">B4</text>
+  <rect x="30" y="101" width="54" height="25" rx="3" fill="#e8ecf1" stroke="#111111" stroke-width="0.85"/>
+  <text x="57" y="116.7" text-anchor="middle" font-size="8.7" fill="#111111">Decode C1</text>
+  <rect x="84" y="101" width="96" height="25" rx="3" fill="#dc8969" stroke="#111111" stroke-width="0.85"/>
+  <text x="132" y="116.7" text-anchor="middle" font-size="8.7" fill="#ffffff">Leaked 1.02 s</text>
+  <rect x="180" y="101" width="48" height="25" rx="3" fill="#e8ecf1" stroke="#111111" stroke-width="0.85"/>
+  <text x="204" y="116.7" text-anchor="middle" font-size="8.7" fill="#111111">Cancel</text>
+
+  <!-- Row 4: Ours -->
+  <text x="4" y="153" text-anchor="start" font-size="9.0" font-weight="700" fill="#111111">Ours</text>
+  <rect x="30" y="137" width="52" height="25" rx="3" fill="#eef4fb" stroke="#111111" stroke-width="0.85"/>
+  <text x="56" y="152.7" text-anchor="middle" font-size="8.7" fill="#111111">Dec [AT]</text>
+  <rect x="82" y="137" width="20" height="25" rx="3" fill="#483e8c" stroke="#111111" stroke-width="0.85"/>
+  <text x="92" y="152.7" text-anchor="middle" font-size="8.7" fill="#ffffff">V</text>
+  <rect x="102" y="137" width="54" height="25" rx="3" fill="#1b76d2" stroke="#111111" stroke-width="0.85"/>
+  <text x="129" y="152.7" text-anchor="middle" font-size="8.7" fill="#ffffff">TTS C1</text>
+  <rect x="156" y="137" width="72" height="25" rx="3" fill="#483e8c" stroke="#111111" stroke-width="0.85"/>
+  <text x="192" y="152.7" text-anchor="middle" font-size="8.7" fill="#ffffff">Hold+Joint V</text>
+
+  <!-- Clean TTFA reduction arrow -->
+  <line x1="104" y1="173" x2="156" y2="173" stroke="#483e8c" stroke-width="1.05" marker-start="url(#arr-pl)" marker-end="url(#arr-p)"/>
+  <text x="130" y="189" text-anchor="middle" font-size="8.8" fill="#483e8c">−41.9% to −47.6% TTFA P95</text>
+
+  <!-- ================= (b) ORTHOGONAL FAIL-CLOSED FSM ================= -->
+  <text x="378" y="15" text-anchor="middle" font-size="9.8" fill="#111111">(b) Fail-Closed CommitParser FSM</text>
+
+  <!-- Top Orthogonal Bypass Rail: OPEN -> COMMIT ("Atomic pass") -->
+  <path d="M 281 58 L 281 36 L 474 36 L 474 56" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <text x="377" y="31.5" text-anchor="middle" font-size="8.7" fill="#111111">Atomic pass</text>
+
+  <!-- Top Row Boxes (3 solid ZLab blocks, crisp 0.85pt black borders, snug text, generous arrow spacing) -->
+  <!-- OPEN -->
+  <rect x="246" y="58" width="70" height="38" rx="5" fill="#1b76d2" stroke="#111111" stroke-width="0.85"/>
+  <text x="281" y="73.5" text-anchor="middle" font-size="8.9" fill="#ffffff">OPEN</text>
+  <text x="281" y="86.5" text-anchor="middle" font-size="8.6" fill="#ffffff">Verify atomic</text>
+
+  <!-- OPEN -> HOLD_BLOCK -->
+  <line x1="316" y1="77" x2="340" y2="77" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <text x="328" y="71.5" text-anchor="middle" font-size="8.6" fill="#111111">Dep</text>
+
+  <!-- HOLD_BLOCK -->
+  <rect x="342" y="58" width="72" height="38" rx="5" fill="#483e8c" stroke="#111111" stroke-width="0.85"/>
+  <text x="378" y="73.5" text-anchor="middle" font-size="8.9" fill="#ffffff">HOLD_BLOCK</text>
+  <text x="378" y="86.5" text-anchor="middle" font-size="8.6" fill="#ffffff">Joint check</text>
+
+  <!-- HOLD_BLOCK -> COMMIT -->
+  <line x1="414" y1="77" x2="438" y2="77" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <text x="426" y="71.5" text-anchor="middle" font-size="8.6" fill="#111111">Pass</text>
+
+  <!-- COMMIT -->
+  <rect x="440" y="58" width="68" height="38" rx="5" fill="#1b76d2" stroke="#111111" stroke-width="0.85"/>
+  <text x="474" y="73.5" text-anchor="middle" font-size="8.9" fill="#ffffff">COMMIT</text>
+  <text x="474" y="86.5" text-anchor="middle" font-size="8.6" fill="#ffffff">CAS → TTS</text>
+
+  <!-- Strictly Orthogonal Downward Bus to FALLBACK (Fail) -->
+  <line x1="281" y1="96" x2="281" y2="132" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <path d="M 362 96 L 362 114 L 324 114 L 324 132" fill="none" stroke="#111111" stroke-width="1.0" marker-end="url(#arr)"/>
+  <text x="312" y="109.5" text-anchor="middle" font-size="8.7" fill="#111111">Fail</text>
+
+  <!-- Strictly Orthogonal Dashed Downward Bus to ABORT_DRIFT (EED drift) -->
+  <path d="M 396 96 L 396 114 L 428 114 L 428 132" fill="none" stroke="#111111" stroke-width="1.0" stroke-dasharray="3.5 2.5" marker-end="url(#arr)"/>
+  <line x1="474" y1="96" x2="474" y2="132" stroke="#111111" stroke-width="1.0" stroke-dasharray="3.5 2.5" marker-end="url(#arr)"/>
+  <text x="446" y="109.5" text-anchor="middle" font-size="8.7" fill="#111111">EED drift</text>
+
+  <!-- Bottom Row Boxes (2 solid ZLab blocks, zero overlap) -->
+  <rect x="246" y="134" width="120" height="44" rx="5" fill="#dc8969" stroke="#111111" stroke-width="0.85"/>
+  <text x="306" y="150" text-anchor="middle" font-size="8.9" fill="#ffffff">FALLBACK</text>
+  <text x="306" y="162.5" text-anchor="middle" font-size="8.6" fill="#ffffff">Prefix-safe template</text>
+  <text x="306" y="173.5" text-anchor="middle" font-size="8.6" fill="#ffffff">from Φ(S_EED)</text>
+
+  <rect x="382" y="134" width="126" height="44" rx="5" fill="#5c6670" stroke="#111111" stroke-width="0.85"/>
+  <text x="445" y="150" text-anchor="middle" font-size="8.9" fill="#ffffff">ABORT_DRIFT</text>
+  <text x="445" y="162.5" text-anchor="middle" font-size="8.6" fill="#ffffff">Cancel PlaybackHandle</text>
+  <text x="445" y="173.5" text-anchor="middle" font-size="8.6" fill="#ffffff">(0 further emits)</text>
+</svg>
+</div>
+</body>
+</html>

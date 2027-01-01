@@ -1,0 +1,61 @@
+{
+  "schema_version": "epistemic_commit.m4_fair_v2_provenance.v1",
+  "branch": "main",
+  "hardware_metadata": {
+    "gpu": "1 x NVIDIA GeForce RTX 2080 Ti (22,528 MiB physical VRAM, Turing SM 7.5)",
+    "physical_gpu_id": 0,
+    "nvml_physical_gpu_indices": [
+      0
+    ],
+    "forbidden_physical_gpus": [
+      1
+    ],
+    "nvml_sample_interval_ms": 20.0,
+    "vlm_t1": "Qwen2.5-VL-7B-Instruct (FP16, 15,868.6 MiB)",
+    "vlm_t2": "Qwen2.5-1.5B-Instruct (FP16, 2,945.3-2,945.7 MiB)",
+    "neural_tts": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice (BF16, 2,061.8-2,072.6 MiB, 24 kHz real PCM WAV)",
+    "n_total_records": 282,
+    "suites_executed": [
+      "E4",
+      "E5a",
+      "E5b",
+      "E5c"
+    ],
+    "vram_submodes_executed": [
+      "native_22gb",
+      "quota_11gb"
+    ]
+  },
+  "pinned_cryptographic_ids": {
+    "calib_provider_sha256": "55dfbfae136c402e893ec27b83aac9ec77d22ebd6d981bc2db8021dcbdde61ed",
+    "verifier_policy_sha256": "1469a639f05aad835f7971b07cf81625d5c3eaaa7f9f6094725b5cf9995ccb95"
+  },
+  "frozen_files": {
+    "systems_paper/results/m4_fair_v2/m4_contention_energy_summary.json": {
+      "sha256": "eed5587e1c20db16a0a7c211d8c18de270b458106b750608fb694dc0c97a6dfb",
+      "size_bytes": 242210,
+      "lines": 8124
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu0_m4_v2/m4_contention_energy.shard_000_of_001.jsonl": {
+      "sha256": "910ecd30499ccb153ca268542e18f014207287527c1dec3f2d3738ac020ccf1d",
+      "size_bytes": 344850,
+      "lines": 282
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu0_m4_v2/m4_contention_energy.shard_000_of_001.state.json": {
+      "sha256": "7b9341a9e1e793518a7444f9e0cb141731f491c70c258bb64f06d1077504cc6f",
+      "size_bytes": 362,
+      "lines": 14
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu0_m4_v2/model_inventory_native_22gb.json": {
+      "sha256": "b324150528f316f3027a77e3b39fa84183c75ab5e749cc492bba9dcb8a2bd1ad",
+      "size_bytes": 552,
+      "lines": 21
+    },
+    "systems_paper/results/m3_m4_checkpoints/local_gpu0_m4_v2/model_inventory_quota_11gb.json": {
+      "sha256": "48eaadf4d06562ced3843406f39388d37f7cda572ff45e92538478495d0a5f9a",
+      "size_bytes": 434,
+      "lines": 16
+    }
+  },
+  "public_release_note": "Local workstation path prefixes in worker_python/checkpoint metadata were anonymized for public release; all experimental telemetry and measurements are bit-identical."
+}

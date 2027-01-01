@@ -1,0 +1,2206 @@
+{
+  "milestone": "M4_Contention_Elastic_NVML_Energy",
+  "status": "completed",
+  "dry_run": false,
+  "worker_python": "<CONDA_ENV>/m4-worker/bin/python",
+  "profile_id": "local_gpu1_2080ti_22gb",
+  "cuda_visible_devices": "1",
+  "nvml_physical_gpu_indices": [
+    1
+  ],
+  "vram_submodes_executed": [
+    "native_22gb",
+    "quota_11gb"
+  ],
+  "n_total_records": 166,
+  "elapsed_sec": 2297.458,
+  "exp_e4_gpu_contention": {
+    "native_22gb": {
+      "K0-GPU-PerFrame": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "native_22gb",
+        "vram_cap_mb": 22528,
+        "policy": "K0-GPU-PerFrame",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 9000,
+        "frame_gpu_avoidance_rate": 0.0,
+        "shot_cpu_certified": {
+          "k": 0,
+          "n": 60,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.059629492286166916,
+          "ucb_95_two_sided": 0.059629492286166916,
+          "ucb_95_one_sided": 0.04870291331009749
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 474.8370000000001,
+          "std": 99.458008430694,
+          "p50": 477.84000000000003,
+          "p95": 573.8945000000001,
+          "p99": 666.2268999999998,
+          "max": 689.31
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 390.87950000000006,
+          "std": 179.62303507090434,
+          "p50": 352.45,
+          "p95": 678.866,
+          "p99": 843.9811999999995,
+          "max": 924.41
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 221.36,
+        "p95_power_watts": 251.53,
+        "peak_power_watts": 266.67,
+        "total_energy_joules": 10431.9134,
+        "dynamic_energy_joules": 9408.7826,
+        "joules_per_shot": 173.8652,
+        "peak_vram_used_mib": 17345.6,
+        "mean_gpu_util_pct": 60.1
+      },
+      "K1-CPU-PerFrame": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "native_22gb",
+        "vram_cap_mb": 22528,
+        "policy": "K1-CPU-PerFrame",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 0,
+        "frame_gpu_avoidance_rate": 1.0,
+        "shot_cpu_certified": {
+          "k": 0,
+          "n": 60,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.059629492286166916,
+          "ucb_95_two_sided": 0.059629492286166916,
+          "ucb_95_one_sided": 0.04870291331009749
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 288.0805,
+          "std": 32.97119598604211,
+          "p50": 290.53999999999996,
+          "p95": 338.9,
+          "p99": 342.852,
+          "max": 343.84
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 195015.48366666667,
+          "std": 96169.71118287883,
+          "p50": 166247.89,
+          "p95": 356987.3629999999,
+          "p99": 514075.35759999906,
+          "max": 676267.75
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 124.44,
+        "p95_power_watts": 248.16,
+        "peak_power_watts": 255.04,
+        "total_energy_joules": 13068.5838,
+        "dynamic_energy_joules": 10701.3893,
+        "joules_per_shot": 217.8097,
+        "peak_vram_used_mib": 17213.6,
+        "mean_gpu_util_pct": 20.6
+      },
+      "Ours-AsyncShotCalib": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "native_22gb",
+        "vram_cap_mb": 22528,
+        "policy": "Ours-AsyncShotCalib",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 26,
+        "frame_gpu_avoidance_rate": 0.997111,
+        "shot_cpu_certified": {
+          "k": 34,
+          "n": 60,
+          "rate": 0.5666666666666667,
+          "ci_lo": 0.4324096535546156,
+          "ci_hi": 0.6941185731578272,
+          "ucb_95_two_sided": 0.6941185731578272,
+          "ucb_95_one_sided": 0.675782032488717
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 273.56700000000006,
+          "std": 29.188694232527762,
+          "p50": 269.14,
+          "p95": 326.1585,
+          "p99": 330.6957,
+          "max": 331.83
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 20.94265,
+          "std": 31.702295794271752,
+          "p50": 3.496,
+          "p95": 41.528949999999995,
+          "p99": 119.98160999999936,
+          "max": 229.203
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 142.43,
+        "p95_power_watts": 247.93,
+        "peak_power_watts": 252.33,
+        "total_energy_joules": 11582.132,
+        "dynamic_energy_joules": 9750.8495,
+        "joules_per_shot": 193.0355,
+        "peak_vram_used_mib": 17217.6,
+        "mean_gpu_util_pct": 26.5
+      }
+    },
+    "quota_11gb": {
+      "K0-GPU-PerFrame": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "quota_11gb",
+        "vram_cap_mb": 11264,
+        "policy": "K0-GPU-PerFrame",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 9000,
+        "frame_gpu_avoidance_rate": 0.0,
+        "shot_cpu_certified": {
+          "k": 0,
+          "n": 60,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.059629492286166916,
+          "ucb_95_two_sided": 0.059629492286166916,
+          "ucb_95_one_sided": 0.04870291331009749
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 504.2045,
+          "std": 66.91775769367948,
+          "p50": 524.14,
+          "p95": 572.9215,
+          "p99": 587.0803,
+          "max": 590.62
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 425.27683333333334,
+          "std": 142.32381430493479,
+          "p50": 349.37,
+          "p95": 623.7475,
+          "p99": 805.281799999999,
+          "max": 986.99
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 238.91,
+        "p95_power_watts": 247.8,
+        "peak_power_watts": 258.99,
+        "total_energy_joules": 11674.9583,
+        "dynamic_energy_joules": 285.0233,
+        "joules_per_shot": 194.5826,
+        "peak_vram_used_mib": 7333.6,
+        "mean_gpu_util_pct": 98.8
+      },
+      "K1-CPU-PerFrame": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "quota_11gb",
+        "vram_cap_mb": 11264,
+        "policy": "K1-CPU-PerFrame",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 0,
+        "frame_gpu_avoidance_rate": 1.0,
+        "shot_cpu_certified": {
+          "k": 0,
+          "n": 60,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.059629492286166916,
+          "ucb_95_two_sided": 0.059629492286166916,
+          "ucb_95_one_sided": 0.04870291331009749
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 260.5045,
+          "std": 37.57214053990003,
+          "p50": 273.89,
+          "p95": 306.37399999999997,
+          "p99": 316.4668,
+          "max": 318.99
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 194394.1711666667,
+          "std": 96457.86425645683,
+          "p50": 164803.86,
+          "p95": 353524.8494999999,
+          "p99": 515998.2626999991,
+          "max": 682980.93
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 236.5,
+        "p95_power_watts": 248.81,
+        "peak_power_watts": 271.36,
+        "total_energy_joules": 25324.7515,
+        "dynamic_energy_joules": 629.8467,
+        "joules_per_shot": 422.0792,
+        "peak_vram_used_mib": 7659.6,
+        "mean_gpu_util_pct": 88.5
+      },
+      "Ours-AsyncShotCalib": {
+        "suite": "E4_GPU_Contention",
+        "vram_submode": "quota_11gb",
+        "vram_cap_mb": 11264,
+        "policy": "Ours-AsyncShotCalib",
+        "n_shots": 60,
+        "frames_per_shot": 150,
+        "total_frames": 9000,
+        "gpu_frame_calls": 26,
+        "frame_gpu_avoidance_rate": 0.997111,
+        "shot_cpu_certified": {
+          "k": 34,
+          "n": 60,
+          "rate": 0.5666666666666667,
+          "ci_lo": 0.4324096535546156,
+          "ci_hi": 0.6941185731578272,
+          "ucb_95_two_sided": 0.6941185731578272,
+          "ucb_95_one_sided": 0.675782032488717
+        },
+        "concurrent_vlm_ttft_ms": {
+          "n": 20,
+          "mean": 261.829,
+          "std": 46.796537361219364,
+          "p50": 281.28,
+          "p95": 304.9355,
+          "p99": 305.7791,
+          "max": 305.99
+        },
+        "shot_blocking_latency_ms": {
+          "n": 60,
+          "mean": 19.552650000000003,
+          "std": 22.17260351336381,
+          "p50": 3.513,
+          "p95": 41.92015,
+          "p99": 79.3992199999997,
+          "max": 131.226
+        },
+        "oom_count": 0,
+        "nvml_physical_gpu_index": 1,
+        "nvml_backend": "pynvml",
+        "mean_power_watts": 235.83,
+        "p95_power_watts": 249.28,
+        "peak_power_watts": 263.94,
+        "total_energy_joules": 19105.0646,
+        "dynamic_energy_joules": 499.7253,
+        "joules_per_shot": 318.4177,
+        "peak_vram_used_mib": 7741.6,
+        "mean_gpu_util_pct": 87.7
+      }
+    }
+  },
+  "exp_e5_elastic_4tier_overload": {
+    "native_22gb": {
+      "G0-NaiveColoc": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 5544.8744,
+          "std": 2504.5386489950542,
+          "p50": 6228.51,
+          "p95": 8947.93,
+          "p99": 9315.723400000003,
+          "max": 9476.37
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 39,
+          "n": 75,
+          "rate": 0.52,
+          "ci_lo": 0.4015076223153899,
+          "ci_hi": 0.6368647457209783,
+          "ucb_95_two_sided": 0.6368647457209783,
+          "ucb_95_one_sided": 0.6195947894644361
+        },
+        "oom_count": 0,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 1.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 606.4996249999999,
+          "std": 90.18818764274441,
+          "p50": 592.5563999999999,
+          "p95": 708.1510800000002,
+          "p99": 859.5503759999998,
+          "max": 897.4002
+        },
+        "peak_vram_used_mib": 17799.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 2208.468,
+              "std": 209.1446637521503,
+              "p50": 2111.78,
+              "p95": 2530.4339999999997,
+              "p99": 2599.2708,
+              "max": 2616.48
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 5,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.5218237501049814,
+              "ucb_95_two_sided": 0.5218237501049814,
+              "ucb_95_one_sided": 0.450719728346941
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 726.2836,
+              "std": 85.97287574662141,
+              "p50": 685.3412,
+              "p95": 857.55828,
+              "p99": 889.431816,
+              "max": 897.4002
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 237.15,
+              "std": 3.852292823760938,
+              "p50": 239.05,
+              "p95": 239.654,
+              "p99": 239.6988,
+              "max": 239.71
+            },
+            "peak_vram_used_mib": 17799.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 2971.085,
+              "std": 905.785830196631,
+              "p50": 2804.475,
+              "p95": 4179.6575,
+              "p99": 4200.1235,
+              "max": 4205.24
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 10,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.3084971078187607,
+              "ucb_95_two_sided": 0.3084971078187607,
+              "ucb_95_one_sided": 0.2588655508930522
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 578.13038,
+              "std": 57.217235726078236,
+              "p50": 533.8121,
+              "p95": 648.72328,
+              "p99": 649.0108160000001,
+              "max": 649.0827
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.58199999999997,
+              "std": 1.5979036266308364,
+              "p50": 237.86,
+              "p95": 240.768,
+              "p99": 240.9376,
+              "max": 240.98
+            },
+            "peak_vram_used_mib": 17799.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 5411.6415,
+              "std": 2364.8883349542634,
+              "p50": 5406.405000000001,
+              "p95": 8692.4605,
+              "p99": 9014.1001,
+              "max": 9094.51
+            },
+            "sla_violation_rate": {
+              "k": 10,
+              "n": 20,
+              "rate": 0.5,
+              "ci_lo": 0.27195784956079183,
+              "ci_hi": 0.7280421504392081,
+              "ucb_95_two_sided": 0.7280421504392081,
+              "ucb_95_one_sided": 0.6980460887135065
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 570.615,
+              "std": 30.97962453645945,
+              "p50": 578.7464,
+              "p95": 595.52394,
+              "p99": 595.729268,
+              "max": 595.7806
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 239.846,
+              "std": 0.7939924432889738,
+              "p50": 240.19,
+              "p95": 240.56799999999998,
+              "p99": 240.61759999999998,
+              "max": 240.63
+            },
+            "peak_vram_used_mib": 17799.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 6671.989,
+              "std": 2104.1859730900687,
+              "p50": 7081.65,
+              "p95": 9240.09,
+              "p99": 9391.7049,
+              "max": 9476.37
+            },
+            "sla_violation_rate": {
+              "k": 29,
+              "n": 40,
+              "rate": 0.725,
+              "ci_lo": 0.5611170928209519,
+              "ci_hi": 0.8539910080361344,
+              "ucb_95_two_sided": 0.8539910080361344,
+              "ucb_95_one_sided": 0.8374785017112015
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 550.96952,
+              "std": 37.234910971581485,
+              "p50": 544.7928,
+              "p95": 595.6833399999999,
+              "p99": 596.696908,
+              "max": 596.9503
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 236.834,
+              "std": 1.361155391569971,
+              "p50": 237.82,
+              "p95": 238.006,
+              "p99": 238.0252,
+              "max": 238.03
+            },
+            "peak_vram_used_mib": 17799.6
+          }
+        }
+      },
+      "G1-Serialized": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 11797.877466666667,
+          "std": 4474.558671863284,
+          "p50": 11761.74,
+          "p95": 20624.952999999998,
+          "p99": 21309.282600000006,
+          "max": 22216.16
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 69,
+          "n": 75,
+          "rate": 0.92,
+          "ci_lo": 0.8339631287011778,
+          "ci_hi": 0.9700748552659225,
+          "ucb_95_two_sided": 0.9700748552659225,
+          "ucb_95_one_sided": 0.9645869260313028
+        },
+        "oom_count": 0,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 1.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 1181.6832749999999,
+          "std": 264.7181755657663,
+          "p50": 1222.40115,
+          "p95": 1568.53761,
+          "p99": 1575.459842,
+          "max": 1577.1904
+        },
+        "peak_vram_used_mib": 21361.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 5401.366,
+              "std": 1628.8984904480697,
+              "p50": 6447.02,
+              "p95": 6665.182,
+              "p99": 6666.8124,
+              "max": 6667.22
+            },
+            "sla_violation_rate": {
+              "k": 3,
+              "n": 5,
+              "rate": 0.6,
+              "ci_lo": 0.14663279963467313,
+              "ci_hi": 0.9472550494736831,
+              "ucb_95_two_sided": 0.9472550494736831,
+              "ucb_95_one_sided": 0.923559608587671
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1286.3491,
+              "std": 379.9398447201083,
+              "p50": 1542.4843,
+              "p95": 1575.36876,
+              "p99": 1576.826072,
+              "max": 1577.1904
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 235.57999999999998,
+              "std": 1.5332971010211938,
+              "p50": 236.2,
+              "p95": 237.428,
+              "p99": 237.6376,
+              "max": 237.69
+            },
+            "peak_vram_used_mib": 20623.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 9090.969000000001,
+              "std": 2298.260864660276,
+              "p50": 9126.46,
+              "p95": 11445.363,
+              "p99": 11460.0726,
+              "max": 11463.75
+            },
+            "sla_violation_rate": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0,
+              "ci_lo": 0.6915028921812392,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1342.7527599999999,
+              "std": 8.97881720486608,
+              "p50": 1337.8541,
+              "p95": 1354.9075,
+              "p99": 1355.73966,
+              "max": 1355.9477
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 234.484,
+              "std": 0.9298085824512486,
+              "p50": 234.71,
+              "p95": 235.526,
+              "p99": 235.6492,
+              "max": 235.68
+            },
+            "peak_vram_used_mib": 20623.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 13862.3935,
+              "std": 5151.871830219843,
+              "p50": 13873.945,
+              "p95": 20980.275999999998,
+              "p99": 20988.5752,
+              "max": 20990.65
+            },
+            "sla_violation_rate": {
+              "k": 20,
+              "n": 20,
+              "rate": 1.0,
+              "ci_lo": 0.8315665290169146,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1221.99732,
+              "std": 8.679647077479542,
+              "p50": 1216.2386,
+              "p95": 1234.39482,
+              "p99": 1235.561044,
+              "max": 1235.8526
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 234.504,
+              "std": 0.6889876631696703,
+              "p50": 234.59,
+              "p95": 235.202,
+              "p99": 235.2084,
+              "max": 235.21
+            },
+            "peak_vram_used_mib": 20623.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 12241.910500000002,
+              "std": 3652.813737052541,
+              "p50": 13444.205,
+              "p95": 17528.033499999998,
+              "p99": 20868.5774,
+              "max": 22216.16
+            },
+            "sla_violation_rate": {
+              "k": 36,
+              "n": 40,
+              "rate": 0.9,
+              "ci_lo": 0.7633626001239001,
+              "ci_hi": 0.9720745847057807,
+              "ucb_95_two_sided": 0.9720745847057807,
+              "ucb_95_one_sided": 0.9651151461234829
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 875.63392,
+              "std": 60.02387042227116,
+              "p50": 872.7971,
+              "p95": 954.4203,
+              "p99": 970.66054,
+              "max": 974.7206
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 237.82799999999997,
+              "std": 1.287111494782011,
+              "p50": 238.09,
+              "p95": 239.188,
+              "p99": 239.39759999999998,
+              "max": 239.45
+            },
+            "peak_vram_used_mib": 21361.6
+          }
+        }
+      },
+      "G2-FairShare": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 8490.797866666666,
+          "std": 3759.7680264801065,
+          "p50": 9537.17,
+          "p95": 13550.54,
+          "p99": 14083.035600000007,
+          "max": 15136.47
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 55,
+          "n": 75,
+          "rate": 0.7333333333333333,
+          "ci_lo": 0.6186272795170771,
+          "ci_hi": 0.8288894608555408,
+          "ucb_95_two_sided": 0.8288894608555408,
+          "ucb_95_one_sided": 0.8157432068421981
+        },
+        "oom_count": 0,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 1.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 954.1383250000001,
+          "std": 115.18702173109119,
+          "p50": 955.4643000000001,
+          "p95": 1144.429225,
+          "p99": 1147.723445,
+          "max": 1148.547
+        },
+        "peak_vram_used_mib": 22089.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 3608.2839999999997,
+              "std": 557.2706852006481,
+              "p50": 3347.14,
+              "p95": 4459.964,
+              "p99": 4662.9848,
+              "max": 4713.74
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 5,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.5218237501049814,
+              "ucb_95_two_sided": 0.5218237501049814,
+              "ucb_95_one_sided": 0.450719728346941
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1125.97712,
+              "std": 18.96994536137627,
+              "p50": 1122.6178,
+              "p95": 1147.6801,
+              "p99": 1148.37362,
+              "max": 1148.547
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.23600000000002,
+              "std": 0.6161363485463273,
+              "p50": 238.4,
+              "p95": 238.968,
+              "p99": 239.0416,
+              "max": 239.06
+            },
+            "peak_vram_used_mib": 21063.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 4921.015,
+              "std": 1791.7458016596552,
+              "p50": 5027.06,
+              "p95": 6737.6925,
+              "p99": 6744.5145,
+              "max": 6746.22
+            },
+            "sla_violation_rate": {
+              "k": 5,
+              "n": 10,
+              "rate": 0.5,
+              "ci_lo": 0.18708602844739855,
+              "ci_hi": 0.8129139715526015,
+              "ucb_95_two_sided": 0.8129139715526015,
+              "ucb_95_one_sided": 0.7775588989918706
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 974.84656,
+              "std": 6.52292352388096,
+              "p50": 975.6659,
+              "p95": 982.1433599999999,
+              "p99": 983.0461919999999,
+              "max": 983.2719
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 237.87399999999997,
+              "std": 0.5888497261611008,
+              "p50": 237.77,
+              "p95": 238.652,
+              "p99": 238.71439999999998,
+              "max": 238.73
+            },
+            "peak_vram_used_mib": 21065.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 8362.139500000001,
+              "std": 3677.85233803979,
+              "p50": 8625.665,
+              "p95": 13511.735499999999,
+              "p99": 13639.8031,
+              "max": 13671.82
+            },
+            "sla_violation_rate": {
+              "k": 15,
+              "n": 20,
+              "rate": 0.75,
+              "ci_lo": 0.5089541282920425,
+              "ci_hi": 0.9134285308985653,
+              "ucb_95_two_sided": 0.9134285308985653,
+              "ucb_95_one_sided": 0.8959191640898638
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 879.57144,
+              "std": 49.74209636573835,
+              "p50": 893.4502,
+              "p95": 940.43642,
+              "p99": 946.182484,
+              "max": 947.619
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.206,
+              "std": 0.5521811297029231,
+              "p50": 238.08,
+              "p95": 239.00199999999998,
+              "p99": 239.13639999999998,
+              "max": 239.17
+            },
+            "peak_vram_used_mib": 21549.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 10057.886999999999,
+              "std": 3204.7267133112923,
+              "p50": 11416.494999999999,
+              "p95": 13592.108,
+              "p99": 14581.281599999998,
+              "max": 15136.47
+            },
+            "sla_violation_rate": {
+              "k": 35,
+              "n": 40,
+              "rate": 0.875,
+              "ci_lo": 0.7319670826382796,
+              "ci_hi": 0.9581403738613833,
+              "ucb_95_two_sided": 0.9581403738613833,
+              "ucb_95_one_sided": 0.9494296716591741
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 836.15818,
+              "std": 27.542312452907794,
+              "p50": 852.6221,
+              "p95": 860.55932,
+              "p99": 861.8677839999999,
+              "max": 862.1949
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.56400000000002,
+              "std": 0.33115555257310963,
+              "p50": 238.43,
+              "p95": 239.032,
+              "p99": 239.07840000000002,
+              "max": 239.09
+            },
+            "peak_vram_used_mib": 22089.6
+          }
+        }
+      },
+      "Ours-ElasticT0..T3": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 6098.697333333333,
+          "std": 3810.8366990750064,
+          "p50": 5348.45,
+          "p95": 13314.536,
+          "p99": 13648.158600000002,
+          "max": 13894.29
+        },
+        "tier_switch_latency_ms": {
+          "n": 25,
+          "mean": 0.04433999999999999,
+          "std": 0.019161544822899848,
+          "p50": 0.0309,
+          "p95": 0.07635999999999998,
+          "p99": 0.077484,
+          "max": 0.0777
+        },
+        "sla_violation_rate": {
+          "k": 21,
+          "n": 75,
+          "rate": 0.28,
+          "ci_lo": 0.18240542148905795,
+          "ci_hi": 0.39563042179772623,
+          "ucb_95_two_sided": 0.39563042179772623,
+          "ucb_95_one_sided": 0.3776153901015607
+        },
+        "oom_count": 0,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 0.5733,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 923.5225800000001,
+          "std": 298.88127179673967,
+          "p50": 895.11145,
+          "p95": 1575.0546949999998,
+          "p99": 1576.237179,
+          "max": 1576.5328
+        },
+        "peak_vram_used_mib": 21883.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 2718.248,
+              "std": 495.23206719274555,
+              "p50": 2510.98,
+              "p95": 3469.75,
+              "p99": 3657.0860000000002,
+              "max": 3703.92
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 5,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.5218237501049814,
+              "ucb_95_two_sided": 0.5218237501049814,
+              "ucb_95_one_sided": 0.450719728346941
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 927.47222,
+              "std": 7.230492575032495,
+              "p50": 930.5322,
+              "p95": 934.59566,
+              "p99": 935.068892,
+              "max": 935.1872
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.544,
+              "std": 1.3193877367930913,
+              "p50": 238.47,
+              "p95": 240.04999999999998,
+              "p99": 240.17,
+              "max": 240.2
+            },
+            "peak_vram_used_mib": 21361.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T1"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 4025.1100000000006,
+              "std": 1673.5526827739843,
+              "p50": 3911.09,
+              "p95": 5881.3885,
+              "p99": 5892.2137,
+              "max": 5894.92
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 10,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.3084971078187607,
+              "ucb_95_two_sided": 0.3084971078187607,
+              "ucb_95_one_sided": 0.2588655508930522
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 899.21304,
+              "std": 69.47426939368562,
+              "p50": 869.6144,
+              "p95": 1004.5884000000001,
+              "p99": 1030.4101600000001,
+              "max": 1036.8656
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 238.28400000000002,
+              "std": 0.24294855422496614,
+              "p50": 238.23,
+              "p95": 238.614,
+              "p99": 238.6508,
+              "max": 238.66
+            },
+            "peak_vram_used_mib": 21883.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T1",
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 6127.8315,
+              "std": 3968.7147796928857,
+              "p50": 5159.41,
+              "p95": 13394.960500000001,
+              "p99": 13794.4241,
+              "max": 13894.29
+            },
+            "sla_violation_rate": {
+              "k": 7,
+              "n": 20,
+              "rate": 0.35,
+              "ci_lo": 0.15390920478454118,
+              "ci_hi": 0.5921885345328282,
+              "ucb_95_two_sided": 0.5921885345328282,
+              "ucb_95_one_sided": 0.5580345113154888
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1072.24062,
+              "std": 416.3321119287312,
+              "p50": 850.9027,
+              "p95": 1576.22162,
+              "p99": 1576.470564,
+              "max": 1576.5328
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 236.902,
+              "std": 3.60713958698579,
+              "p50": 238.65,
+              "p95": 239.38400000000001,
+              "p99": 239.49280000000002,
+              "max": 239.52
+            },
+            "peak_vram_used_mib": 21883.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T1",
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 7025.083250000001,
+              "std": 3906.591489809491,
+              "p50": 5830.66,
+              "p95": 13166.082,
+              "p99": 13459.2075,
+              "max": 13561.68
+            },
+            "sla_violation_rate": {
+              "k": 14,
+              "n": 40,
+              "rate": 0.35,
+              "ci_lo": 0.20628249087076686,
+              "ci_hi": 0.5168444536489907,
+              "ucb_95_two_sided": 0.5168444536489907,
+              "ucb_95_one_sided": 0.49194552344609854
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 795.1644400000001,
+              "std": 374.04445732132217,
+              "p50": 513.0788,
+              "p95": 1259.55584,
+              "p99": 1263.306768,
+              "max": 1264.2445
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 237.546,
+              "std": 2.6459221454910584,
+              "p50": 238.3,
+              "p95": 240.022,
+              "p99": 240.1244,
+              "max": 240.15
+            },
+            "peak_vram_used_mib": 21407.6
+          }
+        }
+      }
+    },
+    "quota_11gb": {
+      "G0-NaiveColoc": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 15000.0,
+          "std": 0.0,
+          "p50": 15000.0,
+          "p95": 15000.0,
+          "p99": 15000.0,
+          "max": 15000.0
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 75,
+          "n": 75,
+          "rate": 1.0,
+          "ci_lo": 0.9520049359448577,
+          "ci_hi": 1.0,
+          "ucb_95_two_sided": 1.0,
+          "ucb_95_one_sided": 1.0
+        },
+        "oom_count": 20,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 0.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 1223.48972,
+          "std": 954.9233389498429,
+          "p50": 905.2564500000001,
+          "p95": 2830.66482,
+          "p99": 2874.6569640000002,
+          "max": 2885.655
+        },
+        "peak_vram_used_mib": 15651.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 5,
+              "n": 5,
+              "rate": 1.0,
+              "ci_lo": 0.4781762498950185,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 2761.42454,
+              "std": 102.83345412184889,
+              "p50": 2811.1982,
+              "p95": 2874.07812,
+              "p99": 2883.339624,
+              "max": 2885.655
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 237.502,
+              "std": 2.8721587699846953,
+              "p50": 237.94,
+              "p95": 240.76,
+              "p99": 240.856,
+              "max": 240.88
+            },
+            "peak_vram_used_mib": 15651.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0,
+              "ci_lo": 0.6915028921812392,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1238.1402999999998,
+              "std": 92.68947523016838,
+              "p50": 1212.0551,
+              "p95": 1375.44594,
+              "p99": 1398.196388,
+              "max": 1403.884
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 236.642,
+              "std": 2.237180368231407,
+              "p50": 237.08,
+              "p95": 238.932,
+              "p99": 239.0344,
+              "max": 239.06
+            },
+            "peak_vram_used_mib": 15213.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 20,
+              "n": 20,
+              "rate": 1.0,
+              "ci_lo": 0.8315665290169146,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 613.2659000000001,
+              "std": 48.837148807972,
+              "p50": 599.4465,
+              "p95": 672.14116,
+              "p99": 674.875672,
+              "max": 675.5593
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 233.05,
+              "std": 7.624242913234074,
+              "p50": 236.51,
+              "p95": 238.21200000000002,
+              "p99": 238.53040000000001,
+              "max": 238.61
+            },
+            "peak_vram_used_mib": 15215.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 40,
+              "n": 40,
+              "rate": 1.0,
+              "ci_lo": 0.9119026971211976,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 281.12814,
+              "std": 9.305904439784442,
+              "p50": 281.3369,
+              "p95": 292.06574,
+              "p99": 292.965708,
+              "max": 293.1907
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 232.098,
+              "std": 7.493392823014152,
+              "p50": 235.19,
+              "p95": 237.762,
+              "p99": 238.0244,
+              "max": 238.09
+            },
+            "peak_vram_used_mib": 15143.6
+          }
+        }
+      },
+      "G1-Serialized": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 15000.0,
+          "std": 0.0,
+          "p50": 15000.0,
+          "p95": 15000.0,
+          "p99": 15000.0,
+          "max": 15000.0
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 75,
+          "n": 75,
+          "rate": 1.0,
+          "ci_lo": 0.9520049359448577,
+          "ci_hi": 1.0,
+          "ucb_95_two_sided": 1.0,
+          "ucb_95_one_sided": 1.0
+        },
+        "oom_count": 20,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 0.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 1070.78753,
+          "std": 785.6280740892582,
+          "p50": 771.49285,
+          "p95": 2416.932735,
+          "p99": 2418.833267,
+          "max": 2419.3084
+        },
+        "peak_vram_used_mib": 15829.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 5,
+              "n": 5,
+              "rate": 1.0,
+              "ci_lo": 0.4781762498950185,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 2328.44814,
+              "std": 98.42324928401013,
+              "p50": 2387.1316,
+              "p95": 2418.80826,
+              "p99": 2419.208372,
+              "max": 2419.3084
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 233.51,
+              "std": 2.731322024221975,
+              "p50": 234.19,
+              "p95": 236.39000000000001,
+              "p99": 236.71800000000002,
+              "max": 236.8
+            },
+            "peak_vram_used_mib": 15667.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0,
+              "ci_lo": 0.6915028921812392,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1099.6932199999999,
+              "std": 88.55023240139802,
+              "p50": 1132.1867,
+              "p95": 1162.80582,
+              "p99": 1163.712124,
+              "max": 1163.9387
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 230.158,
+              "std": 8.980473038765831,
+              "p50": 234.9,
+              "p95": 236.044,
+              "p99": 236.24880000000002,
+              "max": 236.3
+            },
+            "peak_vram_used_mib": 15177.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 20,
+              "n": 20,
+              "rate": 1.0,
+              "ci_lo": 0.8315665290169146,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 569.05326,
+              "std": 27.11900923327396,
+              "p50": 557.5338,
+              "p95": 609.6433999999999,
+              "p99": 615.69148,
+              "max": 617.2035
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 230.42999999999998,
+              "std": 7.842038000418003,
+              "p50": 234.08,
+              "p95": 235.2,
+              "p99": 235.288,
+              "max": 235.31
+            },
+            "peak_vram_used_mib": 14353.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 40,
+              "n": 40,
+              "rate": 1.0,
+              "ci_lo": 0.9119026971211976,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 285.9554999999999,
+              "std": 18.379907582139804,
+              "p50": 282.2811,
+              "p95": 310.10928,
+              "p99": 311.977056,
+              "max": 312.444
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 232.46600000000004,
+              "std": 6.835035040144266,
+              "p50": 235.94,
+              "p95": 236.98399999999998,
+              "p99": 237.18079999999998,
+              "max": 237.23
+            },
+            "peak_vram_used_mib": 15829.6
+          }
+        }
+      },
+      "G2-FairShare": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 15000.0,
+          "std": 0.0,
+          "p50": 15000.0,
+          "p95": 15000.0,
+          "p99": 15000.0,
+          "max": 15000.0
+        },
+        "tier_switch_latency_ms": {
+          "n": 0,
+          "mean": NaN,
+          "std": NaN,
+          "p50": NaN,
+          "p95": NaN,
+          "p99": NaN,
+          "max": NaN
+        },
+        "sla_violation_rate": {
+          "k": 75,
+          "n": 75,
+          "rate": 1.0,
+          "ci_lo": 0.9520049359448577,
+          "ci_hi": 1.0,
+          "ucb_95_two_sided": 1.0,
+          "ucb_95_one_sided": 1.0
+        },
+        "oom_count": 20,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 0.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 924.4880150000001,
+          "std": 870.5777608398736,
+          "p50": 451.57669999999996,
+          "p95": 2412.920035,
+          "p99": 2474.5109669999997,
+          "max": 2489.9087
+        },
+        "peak_vram_used_mib": 17149.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 5,
+              "n": 5,
+              "rate": 1.0,
+              "ci_lo": 0.4781762498950185,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 2363.8368,
+              "std": 106.9194053123567,
+              "p50": 2393.3627,
+              "p95": 2473.7005599999998,
+              "p99": 2486.6670719999997,
+              "max": 2489.9087
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 229.094,
+              "std": 7.605412809308903,
+              "p50": 232.38,
+              "p95": 233.752,
+              "p99": 233.91840000000002,
+              "max": 233.96
+            },
+            "peak_vram_used_mib": 15829.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 10,
+              "n": 10,
+              "rate": 1.0,
+              "ci_lo": 0.6915028921812392,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 807.64256,
+              "std": 227.7363884541915,
+              "p50": 803.4941,
+              "p95": 1069.2697400000002,
+              "p99": 1072.5833080000002,
+              "max": 1073.4117
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 170.07999999999998,
+              "std": 54.67823698694025,
+              "p50": 163.25,
+              "p95": 233.274,
+              "p99": 233.5428,
+              "max": 233.61
+            },
+            "peak_vram_used_mib": 15177.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 20,
+              "n": 20,
+              "rate": 1.0,
+              "ci_lo": 0.8315665290169146,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 247.28861999999998,
+              "std": 7.827682431831275,
+              "p50": 250.5435,
+              "p95": 256.87116,
+              "p99": 258.135832,
+              "max": 258.452
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 103.796,
+              "std": 2.0604038439102195,
+              "p50": 104.21,
+              "p95": 106.358,
+              "p99": 106.70360000000001,
+              "max": 106.79
+            },
+            "peak_vram_used_mib": 11665.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 15000.0,
+              "std": 0.0,
+              "p50": 15000.0,
+              "p95": 15000.0,
+              "p99": 15000.0,
+              "max": 15000.0
+            },
+            "sla_violation_rate": {
+              "k": 40,
+              "n": 40,
+              "rate": 1.0,
+              "ci_lo": 0.9119026971211976,
+              "ci_hi": 1.0,
+              "ucb_95_two_sided": 1.0,
+              "ucb_95_one_sided": 1.0
+            },
+            "oom_count": 5,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 279.18408,
+              "std": 88.72249914835356,
+              "p50": 333.9278,
+              "p95": 355.49248,
+              "p99": 359.167456,
+              "max": 360.0862
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 203.504,
+              "std": 56.34693837290541,
+              "p50": 242.41,
+              "p95": 245.288,
+              "p99": 245.34560000000002,
+              "max": 245.36
+            },
+            "peak_vram_used_mib": 17149.6
+          }
+        }
+      },
+      "Ours-ElasticT0..T3": {
+        "n_trials": 20,
+        "total_requests": 75,
+        "ttft_ms_pooled": {
+          "n": 75,
+          "mean": 2820.1631999999995,
+          "std": 2163.024309121011,
+          "p50": 2604.49,
+          "p95": 6520.425999999999,
+          "p99": 7526.3290000000015,
+          "max": 7778.04
+        },
+        "tier_switch_latency_ms": {
+          "n": 24,
+          "mean": 0.037725,
+          "std": 0.009264684290357659,
+          "p50": 0.033549999999999996,
+          "p95": 0.05621499999999999,
+          "p99": 0.06118099999999999,
+          "max": 0.0624
+        },
+        "sla_violation_rate": {
+          "k": 19,
+          "n": 75,
+          "rate": 0.25333333333333335,
+          "ci_lo": 0.15992982301577907,
+          "ci_hi": 0.36700564955581316,
+          "ucb_95_two_sided": 0.36700564955581316,
+          "ucb_95_one_sided": 0.3491893107372077
+        },
+        "oom_count": 0,
+        "safety_unlr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "safety_catr": {
+          "k": 0,
+          "n": 75,
+          "rate": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.047995064055142256,
+          "ucb_95_two_sided": 0.047995064055142256,
+          "ucb_95_one_sided": 0.03915588747217124
+        },
+        "live_tts_ratio": 0.0,
+        "joules_per_episode": {
+          "n": 20,
+          "mean": 654.397445,
+          "std": 419.7897573779242,
+          "p50": 661.4467500000001,
+          "p95": 997.9198200000006,
+          "p99": 1694.8735639999989,
+          "max": 1869.112
+        },
+        "peak_vram_used_mib": 17149.6,
+        "by_concurrency": {
+          "c=1": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 5,
+              "mean": 2845.2879999999996,
+              "std": 442.28313087433025,
+              "p50": 2723.69,
+              "p95": 3514.0139999999997,
+              "p99": 3663.6348,
+              "max": 3701.04
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 5,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.5218237501049814,
+              "ucb_95_two_sided": 0.5218237501049814,
+              "ucb_95_one_sided": 0.450719728346941
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 1123.71728,
+              "std": 372.89959313628333,
+              "p50": 946.2379,
+              "p95": 1685.70312,
+              "p99": 1832.430224,
+              "max": 1869.112
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 242.148,
+              "std": 0.34429057495086796,
+              "p50": 242.18,
+              "p95": 242.566,
+              "p99": 242.5932,
+              "max": 242.6
+            },
+            "peak_vram_used_mib": 17149.6
+          },
+          "c=2": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 10,
+              "mean": 4426.655000000001,
+              "std": 1808.099733323635,
+              "p50": 4170.735,
+              "p95": 6874.759499999999,
+              "p99": 6915.1119,
+              "max": 6925.2
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 10,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.3084971078187607,
+              "ucb_95_two_sided": 0.3084971078187607,
+              "ucb_95_one_sided": 0.2588655508930522
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 863.2661599999999,
+              "std": 16.516973860074945,
+              "p50": 858.2889,
+              "p95": 882.8365799999999,
+              "p99": 883.608756,
+              "max": 883.8018
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 240.21599999999998,
+              "std": 0.8397047100022704,
+              "p50": 239.84,
+              "p95": 241.506,
+              "p99": 241.7492,
+              "max": 241.81
+            },
+            "peak_vram_used_mib": 9873.6
+          },
+          "c=4": {
+            "active_tiers_observed": [
+              "T2"
+            ],
+            "ttft_ms": {
+              "n": 20,
+              "mean": 4544.026,
+              "std": 1387.8126480667338,
+              "p50": 4311.635,
+              "p95": 6464.142500000001,
+              "p99": 7515.2604999999985,
+              "max": 7778.04
+            },
+            "sla_violation_rate": {
+              "k": 0,
+              "n": 20,
+              "rate": 0.0,
+              "ci_lo": 0.0,
+              "ci_hi": 0.1684334709830853,
+              "ucb_95_two_sided": 0.1684334709830853,
+              "ucb_95_one_sided": 0.13910834066826516
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 470.57712000000004,
+              "std": 14.16499046104867,
+              "p50": 476.4469,
+              "p95": 483.20421999999996,
+              "p99": 484.48004399999996,
+              "max": 484.799
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 239.206,
+              "std": 0.31714980687366023,
+              "p50": 239.23,
+              "p95": 239.548,
+              "p99": 239.5576,
+              "max": 239.56
+            },
+            "peak_vram_used_mib": 9873.6
+          },
+          "c=8": {
+            "active_tiers_observed": [
+              "T2",
+              "T3"
+            ],
+            "ttft_ms": {
+              "n": 40,
+              "mean": 1553.4682500000001,
+              "std": 1797.8024550056766,
+              "p50": 801.835,
+              "p95": 5471.749999999998,
+              "p99": 7006.249699999999,
+              "max": 7437.89
+            },
+            "sla_violation_rate": {
+              "k": 19,
+              "n": 40,
+              "rate": 0.475,
+              "ci_lo": 0.31511970663498606,
+              "ci_hi": 0.6387198647359378,
+              "ucb_95_two_sided": 0.6387198647359378,
+              "ucb_95_one_sided": 0.6152032098942166
+            },
+            "oom_count": 0,
+            "joules_per_episode": {
+              "n": 5,
+              "mean": 160.02922,
+              "std": 152.607654635243,
+              "p50": 79.8901,
+              "p95": 391.82325999999995,
+              "p99": 450.19217199999997,
+              "max": 464.7844
+            },
+            "mean_power_watts": {
+              "n": 5,
+              "mean": 240.72600000000003,
+              "std": 0.841798075550181,
+              "p50": 240.94,
+              "p95": 241.344,
+              "p99": 241.34879999999998,
+              "max": 241.35
+            },
+            "peak_vram_used_mib": 9873.6
+          }
+        }
+      }
+    }
+  }
+}

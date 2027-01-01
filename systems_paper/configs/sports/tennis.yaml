@@ -1,0 +1,59 @@
+contract_version: "1.0.0"
+sport: tennis
+display_name: "Tennis (ITF)"
+regime: 1
+certicourt_grammar_id: "tennis"
+court_dims:
+  length_m: 23.77
+  width_m: 10.97
+  singles_width_m: 8.23
+  net_height_m: 1.07
+  tau_metric_cm: 15.0
+calibration_policy:
+  backend: "fld"
+  lambda_hat: 0.75
+  max_reproj_err_px: 8.0
+  min_obs_points: 4
+  ring_buffer_max_frames: 30
+  ring_buffer_resize_hw: [384, 640]
+physical_bounds:
+  speed_kmh_min: 30.0
+  speed_kmh_max: 250.0
+  speed_tolerance_kmh: 2.0
+  frame_tolerance: 5
+epistemic_bans:
+  forbid_monocular_high_confidence: true
+  forbid_gated_speed_leak: true
+  forbid_uncertified_3d_metrics: true
+  banned_overclaim_phrases:
+    - "高置信度"
+    - "高置信"
+    - "绝对可靠"
+    - "100%准确"
+    - "完全精确"
+    - "毫无疑问"
+zones:
+  - id: 1
+    code: "deuce_service"
+    label_cn: "一区发球区"
+    aliases: ["平分区发球区", "右发球区", "deuce_service", "deuce service box"]
+  - id: 2
+    code: "ad_service"
+    label_cn: "二区发球区"
+    aliases: ["占先区发球区", "左发球区", "ad_service", "ad service box"]
+  - id: 3
+    code: "deuce_baseline"
+    label_cn: "一区底线"
+    aliases: ["平分区底线", "右底线", "deuce_baseline", "deuce baseline"]
+  - id: 4
+    code: "ad_baseline"
+    label_cn: "二区底线"
+    aliases: ["占先区底线", "左底线", "ad_baseline", "ad baseline"]
+  - id: 5
+    code: "net_front"
+    label_cn: "网前区域"
+    aliases: ["网前区", "网前", "net_front", "net zone"]
+  - id: 6
+    code: "doubles_alley"
+    label_cn: "双打边线通道"
+    aliases: ["双打通道", "边线通道", "doubles_alley", "doubles alley"]

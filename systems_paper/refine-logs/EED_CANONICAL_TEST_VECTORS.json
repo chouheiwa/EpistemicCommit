@@ -1,0 +1,53 @@
+{
+  "negative_zero": {
+    "input": {
+      "speed_kmh": -0.0
+    },
+    "canonical_utf8": "{\"speed_kmh\":0.0}",
+    "sha256": "dc5d5ca86512b86c583fc72ac1fa01aa98a7e50426e309b5155519984f335c9e"
+  },
+  "nan_inf_rejection": {
+    "input": "speed_kmh=NaN, fps=Inf",
+    "canonical_utf8": "{\"fps\":null,\"speed_kmh\":null}",
+    "sha256": "eb10367713f5fb85466afb4d3977a64bb0c96e5ad233fe52d84f93c1c6e55b54"
+  },
+  "half_to_even_rounding": {
+    "input": {
+      "speed_kmh": 82.125,
+      "x_2d": 100.25
+    },
+    "canonical_utf8": "{\"speed_kmh\":82.12,\"x_2d\":100.2}",
+    "sha256": "0254acf689f9e5ac94b7385e580279e64f32edb3844f31a674e16baf6d8d59cc"
+  },
+  "non_epistemic_key_strip": {
+    "input": {
+      "speed_kmh": 90.0,
+      "wall_clock_ts": "2026-12-30T00:00:00Z",
+      "request_id": "req-1"
+    },
+    "canonical_utf8": "{\"speed_kmh\":90.0}"
+  },
+  "length_framing_collision_immunity": {
+    "pair_A": [
+      "ab",
+      "c"
+    ],
+    "pair_B": [
+      "a",
+      "bc"
+    ],
+    "len_frame_A_hex": "0000000261620000000163",
+    "len_frame_B_hex": "0000000161000000026263",
+    "sha256_A": "f2939f903016e5bb29b1e4a61cdbd376220ca03a24180b39995f2d50f2e0a647",
+    "sha256_B": "b534ce16ac9c8b36823f39a395ce8e0e3c7ad9605b82b5444f18cadacd217a5d",
+    "collision_free": true
+  },
+  "utf8_key_ordering": {
+    "input": {
+      "中文": 1,
+      "b": 2,
+      "a": 3
+    },
+    "canonical_utf8": "{\"a\":3,\"b\":2,\"中文\":1}"
+  }
+}

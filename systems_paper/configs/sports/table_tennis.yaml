@@ -1,0 +1,70 @@
+contract_version: "1.0.0"
+sport: table_tennis
+display_name: "Table Tennis (ITTF)"
+regime: 2
+certicourt_grammar_id: "table_tennis"
+court_dims:
+  length_m: 2.74
+  width_m: 1.525
+  net_height_m: 0.1525
+  tau_metric_cm: 5.0
+calibration_policy:
+  backend: "fld"
+  lambda_hat: 0.75
+  max_reproj_err_px: 8.0
+  min_obs_points: 4
+  ring_buffer_max_frames: 30
+  ring_buffer_resize_hw: [384, 640]
+physical_bounds:
+  speed_kmh_min: 5.0
+  speed_kmh_max: 130.0
+  speed_tolerance_kmh: 2.0
+  frame_tolerance: 5
+epistemic_bans:
+  forbid_monocular_high_confidence: true
+  forbid_gated_speed_leak: true
+  forbid_uncertified_3d_metrics: true
+  banned_overclaim_phrases:
+    - "高置信度"
+    - "高置信"
+    - "绝对可靠"
+    - "100%准确"
+    - "完全精确"
+    - "毫无疑问"
+zones:
+  - id: 1
+    code: "short_bh"
+    label_cn: "反手短"
+    aliases: ["反手短球", "短反手", "近台反手短", "远台反手短", "short_bh", "backhand_short"]
+  - id: 2
+    code: "short_mid"
+    label_cn: "中路短"
+    aliases: ["中路短球", "短中路", "近台中路短", "远台中路短", "short_mid", "middle_short"]
+  - id: 3
+    code: "short_fh"
+    label_cn: "正手短"
+    aliases: ["正手短球", "短正手", "近台正手短", "远台正手短", "short_fh", "forehand_short"]
+  - id: 4
+    code: "half_bh"
+    label_cn: "反手半出台"
+    aliases: ["反手半长", "反手半出台球", "half_bh", "backhand_half_long"]
+  - id: 5
+    code: "half_mid"
+    label_cn: "中路半出台"
+    aliases: ["中路半长", "中路半出台球", "近台中路半出台", "远台中路半出台", "half_mid", "middle_half_long"]
+  - id: 6
+    code: "half_fh"
+    label_cn: "正手半出台"
+    aliases: ["正手半长", "正手半出台球", "half_fh", "forehand_half_long"]
+  - id: 7
+    code: "long_bh"
+    label_cn: "反手长"
+    aliases: ["反手长球", "长反手", "近台反手长", "远台反手长", "long_bh", "backhand_long"]
+  - id: 8
+    code: "long_mid"
+    label_cn: "中路长"
+    aliases: ["中路长球", "长中路", "近台中路长", "远台中路长", "long_mid", "middle_long"]
+  - id: 9
+    code: "long_fh"
+    label_cn: "正手长"
+    aliases: ["正手长球", "长正手", "近台正手长", "远台正手长", "long_fh", "forehand_long"]
